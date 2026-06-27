@@ -1,0 +1,15 @@
+{
+  "name": "kolb-marketplace",
+  "description": "Home of the kolb plugin — Kolb's experiential learning cycle for DevOps/Platform engineers.",
+  "owner": {
+    "name": "Henry Pham",
+    "email": "studio@peterbean.net"
+  },
+  "plugins": [
+    {
+      "name": "kolb",
+      "source": "./",
+      "description": "Kolb experiential learning cycle for DevOps/Platform engineers: a guided experiment → reflect → conceptualize → retry loop with a persistent markdown journal and spaced-repetition review."
+    }
+  ]
+}

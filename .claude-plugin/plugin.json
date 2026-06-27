@@ -1,0 +1,19 @@
+{
+  "name": "kolb",
+  "displayName": "Kolb Experiential Learning",
+  "version": "0.1.0",
+  "description": "Coaches DevOps/Platform engineers through Kolb's experiential learning cycle for deliberate skill-building, with a persistent markdown journal and spaced-repetition review.",
+  "author": {
+    "name": "Henry Pham",
+    "email": "studio@peterbean.net"
+  },
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "devops",
+    "kolb",
+    "spaced-repetition",
+    "reflective-practice"
+  ],
+  "hooks": "./hooks/hooks.json"
+}
